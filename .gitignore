@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Secrets & local configuration (NEVER commit)
+.env
+config.local.json
+
+# User local data, audio recordings, slides & model weights
+data/*
+!data/.gitkeep
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.ogg
+*.mp4
+*.mkv
+*.pdf
+*.pptx
+*.ppt
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

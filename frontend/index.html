@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CueScribe — Local Lecture Note Workspace</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <strong>CueScribe</strong>
+      <span class="badge">v0.1 Scaffold</span>
+    </div>
+    <div class="topbar-actions">
+      <!-- TODO: Course Profile selector & API Settings modal trigger -->
+      <span id="system-status">Local GPU ASR + Cloud LLM</span>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <!-- Left Sidebar: Course Profiles & Session History -->
+    <aside class="sidebar">
+      <h2>课程档案 (Course Profiles)</h2>
+      <div id="course-list" class="placeholder">
+        TODO: 课程列表、术语词库与 PPT/PDF 拖拽提词区
+      </div>
+    </aside>
+
+    <!-- Center-Left Pane: LLM Structured Notes with [[MM:SS]] Cue Anchors -->
+    <section class="pane notes-pane">
+      <h2>精华笔记 (AI Notes)</h2>
+      <div id="notes-container" class="placeholder">
+        TODO: Markdown + LaTeX 渲染区，点击时间戳锚点可跳转原音频
+      </div>
+    </section>
+
+    <!-- Right Pane: Raw Timestamped Transcript -->
+    <section class="pane transcript-pane">
+      <h2>原始逐字稿 (Transcript)</h2>
+      <div id="transcript-container" class="placeholder">
+        TODO: 带时间戳的逐字稿，随音频播放自动滚动并高亮当前句
+      </div>
+    </section>
+  </main>
+
+  <footer class="player-bar">
+    <!-- TODO: Native audio player wired to player.js for instant traceback -->
+    <audio id="audio-player" controls></audio>
+  </footer>
+
+  <script type="module" src="/static/js/app.js"></script>
+</body>
+</html>
